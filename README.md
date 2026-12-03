@@ -24,7 +24,7 @@ I take features from the ticket to production: design notes and ADRs, code, test
 **Software Engineer, Full Stack · Mobile Team Lead** · Aug 2025 to present · remote, async
 
 - **Cut fault detection from 3 to 12 days to real time** by proposing and building alerting that opens tickets and sends email, SMS and push alerts.
-- **Released Rener Nexus** on the [App Store](https://apps.apple.com/app/rener-nexus/id6831648503) and [Google Play](https://play.google.com/store/apps/details?id=com.renerenergy.nexus). I'm the only developer (Ionic, Capacitor).
+- **Released Rener Nexus** on the [App Store](https://apps.apple.com/app/rener-nexus/id6831648503) and [Google Play](https://play.google.com/store/apps/details?id=com.renerenergy.nexus). I'm the only developer (React, Capacitor).
 - **Saved about €5,200 a year** by moving alerts from paid SMS to push in that app.
 - **Cut database transaction latency by 40%** by tuning the database with my manager.
 - **Kept operator dashboards on live battery data** by redesigning the real-time telemetry pipeline.
@@ -116,7 +116,7 @@ Each one is live and maintained. I handled design, development, SEO and deployme
 
 - **Languages:** C#, TypeScript, Python, SQL, C++, JavaScript, Rust, Java
 - **Backend:** .NET, ASP.NET Core, Node.js, REST APIs, PostgreSQL, event-driven systems
-- **Frontend and mobile:** React, Next.js, Angular, Vue, Ionic/Capacitor (Android, iOS)
+- **Frontend and mobile:** React, Next.js, Angular, Vue, Capacitor (Android, iOS)
 - **AI:** LLM applications, RAG, vector search, AI agents, forecasting
 - **Cloud and DevOps:** Docker, CI/CD (Azure DevOps, GitHub Actions), Linux servers, network security
 - **Practice:** system design, code review, testing, Agile, technical SEO
