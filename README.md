@@ -1,5 +1,5 @@
 <a href="https://lat0s.com">
-  <img src="assets/hero.svg" width="100%" alt="George Latos, Full-Stack Software Engineer at RENER Energy. C#, .NET, TypeScript, React, Python, Docker, Azure DevOps, Linux.">
+  <img src="assets/hero.svg" width="100%" alt="George Latos, full stack software engineer at RENER Energy. C#, .NET, TypeScript, React, Python, Docker, Azure DevOps, Linux.">
 </a>
 
 <p align="center">
@@ -21,7 +21,7 @@ I take features from the ticket to production: design notes and ADRs, code, test
 
 ## At RENER Energy
 
-**Software Engineer, Full Stack · Mobile Lead** · Aug 2025 to present · remote, async
+**Software Engineer, Full Stack · Mobile Team Lead** · Aug 2025 to present · remote, async
 
 - **Cut fault detection from 3 to 12 days to real time** by proposing and building alerting that opens tickets and sends email, SMS and push alerts.
 - **Released Rener Nexus** on the [App Store](https://apps.apple.com/app/rener-nexus/id6831648503) and [Google Play](https://play.google.com/store/apps/details?id=com.renerenergy.nexus). I'm the only developer (Ionic, Capacitor).
